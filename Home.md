@@ -17,5 +17,3 @@
 -----
 
 **更多信息请查看[官网](https://xfy9326.gitee.io/schedule)**
-
-*注：Github同步更新 [镜像](https://xfy9326.github.io/Schedule/)*
